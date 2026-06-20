@@ -1,2 +1,2 @@
 # amghezi
-This project is just for test 
+Ye gave daram amghezi
